@@ -127,4 +127,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/blog/strengthen-your-cv-and-linkedin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/blog/yak-pidsyly-cv-i-linkedin/"/>
   </url>
+  <url>
+    <loc>https://zakhargaran.com/pro-mene/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/pro-mene/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/pro-mene/"/>
+  </url>
+  <url>
+    <loc>https://zakhargaran.com/en/about/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/pro-mene/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/pro-mene/"/>
+  </url>
 </urlset>
