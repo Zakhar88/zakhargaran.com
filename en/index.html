@@ -41,13 +41,13 @@
   "url": "https://zakhargaran.com/",
   "image": "https://zakhargaran.com/zakhar-garan.jpg",
   "jobTitle": "Senior iOS Engineer, iOS Tech Lead",
-  "description": "iOS developer with 11+ years of experience (Swift, UIKit, Objective-C), creator of the Home Rate app.",
+  "description": "iOS developer with 11 years of experience (Swift, UIKit, Objective-C), creator of the Home Rate app.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Ivano-Frankivsk",
     "addressCountry": "UA"
   },
-  "knowsAbout": ["iOS development", "Swift", "UIKit", "Objective-C", "Server-Driven UI", "AI-assisted development"],
+  "knowsAbout": ["iOS development", "Swift", "UIKit", "SwiftUI", "Objective-C", "Server-Driven UI", "AI-assisted development"],
   "sameAs": [
     "https://www.linkedin.com/in/zakhargaran",
     "https://www.facebook.com/zakhar.garan",
@@ -65,7 +65,20 @@
     "https://about.me/zakhargaran",
     "https://www.producthunt.com/@zakhargaran"
   ],
-  "owns": { "@id": "https://zakhargaran.com/#homerate" }
+  "owns": [{ "@id": "https://zakhargaran.com/#homerate" }, { "@id": "https://zakhargaran.com/#easyvideocleaner" }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "@id": "https://zakhargaran.com/#easyvideocleaner",
+  "name": "Easy Video Cleaner",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "url": "https://apps.apple.com/app/easy-video-cleaner/id6845215959",
+  "author": { "@id": "https://zakhargaran.com/#person" }
 }
 </script>
 <script type="application/ld+json">
@@ -108,7 +121,7 @@
     <img class="photo" src="/zakhar-garan.jpg" width="400" height="400" alt="Zakhar Garan (Захар Гаран), iOS developer from Ivano-Frankivsk">
   </header>
 
-  <p class="lead">Senior iOS Engineer and iOS Tech Lead. For over 11 years I have built native iPhone apps with Swift, Objective-C and UIKit, mostly in healthcare and consumer products. I created Home Rate, an app with residents' reviews of where they live.</p>
+  <p class="lead">Senior iOS Engineer and iOS Tech Lead. For 11 years I have built native iPhone apps with Swift, Objective-C and UIKit, mostly in healthcare and consumer products. I have built and shipped two apps of my own on the App Store: Home Rate in UIKit and Easy Video Cleaner in SwiftUI.</p>
   <div class="actions">
     <a class="btn primary" href="https://apps.apple.com/app/apple-store/id6799967606?pt=118886055&amp;ct=website_en&amp;mt=8">Home Rate on the App Store</a>
     <a class="btn" href="https://www.linkedin.com/in/zakhargaran">LinkedIn</a>
@@ -116,7 +129,7 @@
   </div>
 
   <section id="home-rate" style="margin-top:48px">
-    <p class="label">My app</p>
+    <p class="label">My apps</p>
     <div class="app">
       <svg class="app-icon" viewBox="0 0 88 88" aria-hidden="true">
         <rect width="88" height="88" rx="22" fill="#1d7656"/>
@@ -137,20 +150,46 @@
         <a class="more" href="/en/home-rate/">More about Home Rate →</a>
       </div>
     </div>
+    <div class="app" style="margin-top:20px">
+      <svg class="app-icon" viewBox="0 0 88 88" aria-hidden="true">
+        <rect width="88" height="88" rx="22" fill="#2b4c9a"/>
+        <rect x="20" y="26" width="48" height="36" rx="7" fill="none" stroke="#fff" stroke-width="5"/>
+        <path d="M39 36 L52 44 L39 52 Z" fill="#fff"/>
+      </svg>
+      <div>
+        <h3>Easy Video Cleaner</h3>
+        <p>A free iPhone app that lists the videos in your Photos library from largest to smallest. Preview them, select several and delete or share them to free up space. No ads, no data collection, nothing is uploaded. Built with SwiftUI.</p>
+        <ul class="facts">
+          <li>SwiftUI</li>
+          <li>no ads</li>
+          <li>no data collection</li>
+          <li>iPhone</li>
+        </ul>
+        <a class="btn primary" href="https://apps.apple.com/app/easy-video-cleaner/id6845215959">Download on the App Store</a>
+        <a class="more" href="/en/easy-video-cleaner/privacy/">Privacy policy →</a>
+      </div>
+    </div>
   </section>
 
   <section id="experience">
     <h2>Experience</h2>
     <ul class="stack">
-      <li>Swift</li><li>UIKit</li><li>Objective-C</li><li>Server-Driven UI</li><li>Xcode</li><li>AI-assisted development</li>
+      <li>Swift</li><li>UIKit</li><li>SwiftUI</li><li>Objective-C</li><li>Server-Driven UI</li><li>Xcode</li><li>AI-assisted development</li>
     </ul>
     <ul class="points">
-      <li>11+ years of native iOS development as Senior iOS Engineer and iOS Tech Lead.</li>
+      <li>11 years of native iOS development as Senior iOS Engineer and iOS Tech Lead.</li>
       <li>Large US virtual-healthcare app (~50K launches per day): fully server-driven UI, new SDUI components, a backend-driven rules engine for UI behaviour.</li>
-      <li>Main code reviewer, releases on a two-week cycle, crash rate below 0.5%.</li>
+      <li>Rotating code reviewer, releases on a two-week cycle, helped keep the crash rate below 0.5%.</li>
       <li>Built Home Rate on my own, from code to release and promotion, with an AI-assisted workflow.</li>
+      <li>Easy Video Cleaner in SwiftUI: PhotoKit, AVKit, UIKit interoperability.</li>
     </ul>
   </section>
+
+  <section id="work">
+    <h2>Open to work</h2>
+    <p>I am looking for a Senior iOS Engineer or iOS Tech Lead role, full-time or contract. An office in Ivano-Frankivsk is preferred; hybrid, remote or relocation also work. Message me on <a href="https://www.linkedin.com/in/zakhargaran">LinkedIn</a> or email <a href="mailto:g3axap@gmail.com">g3axap@gmail.com</a>.</p>
+  </section>
+
 
   <section id="blog">
     <h2>Articles</h2>

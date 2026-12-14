@@ -41,13 +41,13 @@
   "url": "https://zakhargaran.com/",
   "image": "https://zakhargaran.com/zakhar-garan.jpg",
   "jobTitle": "Senior iOS Engineer, iOS Tech Lead",
-  "description": "iOS-розробник з 11+ роками досвіду (Swift, UIKit, Objective-C), автор застосунку Home Rate: відгуки про житло.",
+  "description": "iOS-розробник з 11 роками досвіду (Swift, UIKit, Objective-C), автор застосунку Home Rate: відгуки про житло.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Івано-Франківськ",
     "addressCountry": "UA"
   },
-  "knowsAbout": ["iOS development", "Swift", "UIKit", "Objective-C", "Server-Driven UI", "AI-assisted development"],
+  "knowsAbout": ["iOS development", "Swift", "UIKit", "SwiftUI", "Objective-C", "Server-Driven UI", "AI-assisted development"],
   "sameAs": [
     "https://www.linkedin.com/in/zakhargaran",
     "https://www.facebook.com/zakhar.garan",
@@ -65,7 +65,20 @@
     "https://about.me/zakhargaran",
     "https://www.producthunt.com/@zakhargaran"
   ],
-  "owns": { "@id": "https://zakhargaran.com/#homerate" }
+  "owns": [{ "@id": "https://zakhargaran.com/#homerate" }, { "@id": "https://zakhargaran.com/#easyvideocleaner" }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "@id": "https://zakhargaran.com/#easyvideocleaner",
+  "name": "Easy Video Cleaner",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "url": "https://apps.apple.com/app/easy-video-cleaner/id6845215959",
+  "author": { "@id": "https://zakhargaran.com/#person" }
 }
 </script>
 <script type="application/ld+json">
@@ -108,7 +121,7 @@
     <img class="photo" src="/zakhar-garan.jpg" width="400" height="400" alt="Захар Гаран (Zakhar Garan), iOS-розробник з Івано-Франківська">
   </header>
 
-  <p class="lead">Senior iOS-інженер і iOS Tech Lead. Понад 11 років пишу нативні застосунки для iPhone на Swift, Objective-C та UIKit, переважно медичні й споживчі продукти. Створив Home Rate, застосунок з відгуками мешканців про житло.</p>
+  <p class="lead">Senior iOS-інженер і iOS Tech Lead. 11 років пишу нативні застосунки для iPhone на Swift, Objective-C та UIKit, переважно медичні й споживчі продукти. Створив і випустив в App Store два власні застосунки: Home Rate на UIKit і Easy Video Cleaner на SwiftUI.</p>
   <div class="actions">
     <a class="btn primary" href="https://apps.apple.com/app/apple-store/id6799967606?pt=118886055&amp;ct=website&amp;mt=8">Home Rate в App Store</a>
     <a class="btn" href="https://www.linkedin.com/in/zakhargaran">LinkedIn</a>
@@ -116,7 +129,7 @@
   </div>
 
   <section id="home-rate" style="margin-top:48px">
-    <p class="label">Мій застосунок</p>
+    <p class="label">Мої застосунки</p>
     <div class="app">
       <svg class="app-icon" viewBox="0 0 88 88" aria-hidden="true">
         <rect width="88" height="88" rx="22" fill="#1d7656"/>
@@ -137,20 +150,46 @@
         <a class="more" href="/home-rate/">Детальніше про Home Rate →</a>
       </div>
     </div>
+    <div class="app" style="margin-top:20px">
+      <svg class="app-icon" viewBox="0 0 88 88" aria-hidden="true">
+        <rect width="88" height="88" rx="22" fill="#2b4c9a"/>
+        <rect x="20" y="26" width="48" height="36" rx="7" fill="none" stroke="#fff" stroke-width="5"/>
+        <path d="M39 36 L52 44 L39 52 Z" fill="#fff"/>
+      </svg>
+      <div>
+        <h3>Easy Video Cleaner</h3>
+        <p>Безкоштовний застосунок для iPhone, який показує відео з Фото від найбільшого до найменшого. Перегляньте, виберіть кілька й видаліть або поділіться, щоб звільнити місце. Без реклами, без збору даних, нічого не завантажується в мережу. Написаний на SwiftUI.</p>
+        <ul class="facts">
+          <li>SwiftUI</li>
+          <li>без реклами</li>
+          <li>без збору даних</li>
+          <li>iPhone</li>
+        </ul>
+        <a class="btn primary" href="https://apps.apple.com/app/easy-video-cleaner/id6845215959">Завантажити в App Store</a>
+        <a class="more" href="/easy-video-cleaner/privacy/">Політика конфіденційності →</a>
+      </div>
+    </div>
   </section>
 
   <section id="experience">
     <h2>Досвід</h2>
     <ul class="stack">
-      <li>Swift</li><li>UIKit</li><li>Objective-C</li><li>Server-Driven UI</li><li>Xcode</li><li>AI-assisted development</li>
+      <li>Swift</li><li>UIKit</li><li>SwiftUI</li><li>Objective-C</li><li>Server-Driven UI</li><li>Xcode</li><li>AI-assisted development</li>
     </ul>
     <ul class="points">
-      <li>11+ років нативної iOS-розробки, ролі Senior iOS Engineer та iOS Tech Lead.</li>
+      <li>11 років нативної iOS-розробки, ролі Senior iOS Engineer та iOS Tech Lead.</li>
       <li>Великий американський медичний застосунок (~50 тис. запусків на день): server-driven UI, нові SDUI-компоненти, рушій правил для поведінки інтерфейсу.</li>
-      <li>Code review, релізи кожні два тижні, crash rate нижче 0,5%.</li>
+      <li>Code review по черзі з колегами, релізи кожні два тижні, допомагав утримувати crash rate нижче 0,5%.</li>
       <li>Home Rate зробив сам, від коду до релізу й просування, з ШІ-інструментами в роботі.</li>
+      <li>Easy Video Cleaner на SwiftUI: PhotoKit, AVKit, інтеграція UIKit у SwiftUI.</li>
     </ul>
   </section>
+
+  <section id="work">
+    <h2>Відкритий до пропозицій</h2>
+    <p>Шукаю роль Senior iOS Engineer або iOS Tech Lead, повна зайнятість або контракт. Найкраще офіс в Івано-Франківську, також гібрид, віддалено або переїзд. Пишіть у <a href="https://www.linkedin.com/in/zakhargaran">LinkedIn</a> або на <a href="mailto:g3axap@gmail.com">g3axap@gmail.com</a>.</p>
+  </section>
+
 
   <section id="blog">
     <h2>Статті</h2>
