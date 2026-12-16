@@ -182,3 +182,30 @@ footer p { margin: 0 0 6px; }
 .author img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; }
 .author h2 { margin: 0 0 8px; }
 .author p { margin: 0; }
+
+/* Services */
+.services .post-head { padding: 52px 0 40px; }
+.service-intro { display: flex; align-items: center; gap: 24px; }
+.service-intro .eyebrow { margin-bottom: 12px; color: var(--accent); }
+.service-intro .photo { flex: none; width: 116px; height: 116px; }
+.services .lead { margin: 24px 0; }
+.service-list { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 32px; margin: 0; }
+.service-list div { border-top: 1px solid var(--line); padding-top: 16px; }
+.service-list dt { font-weight: 600; margin-bottom: 5px; color: var(--accent); }
+.service-list dd, .service-contact p { margin: 0; font-size: 1rem; }
+.services .channel { display: flex; flex-direction: column; align-items: flex-start; }
+.services .app-icon { width: 52px; height: 52px; border-radius: 13px; margin-bottom: 16px; }
+.services .channel em { margin-top: auto; padding-top: 14px; }
+.service-contact { border: none; background: var(--accent-soft); padding: 28px; border-radius: 24px; margin-bottom: 40px; }
+.service-contact h2 { margin-bottom: 8px; }
+.service-contact .actions { margin: 22px 0 12px; }
+.service-email { font-size: 0.9375rem; }
+@media (max-width: 600px) {
+  .services .post-head { padding-top: 32px; }
+  .service-intro { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .service-intro .photo { width: 76px; height: 76px; }
+  .service-intro h1 { font-size: clamp(1.7rem, 8.4vw, 2.65rem); }
+  .service-list { grid-template-columns: 1fr; gap: 16px; }
+  .service-contact { padding: 20px; }
+  .services .btn { justify-content: center; flex: 1 1 100%; text-align: center; }
+}

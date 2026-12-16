@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://zakhargaran.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/"/>
   </url>
   <url>
     <loc>https://zakhargaran.com/en/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/"/>
@@ -129,14 +129,14 @@
   </url>
   <url>
     <loc>https://zakhargaran.com/pro-mene/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/pro-mene/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/pro-mene/"/>
   </url>
   <url>
     <loc>https://zakhargaran.com/en/about/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/pro-mene/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/pro-mene/"/>
@@ -154,5 +154,19 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/blog/feik-pro-sekretnu-movu-shi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/blog/fake-ai-secret-language-story/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/blog/feik-pro-sekretnu-movu-shi/"/>
+  </url>
+  <url>
+    <loc>https://zakhargaran.com/posluhy/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/posluhy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/posluhy/"/>
+  </url>
+  <url>
+    <loc>https://zakhargaran.com/en/services/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/posluhy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/posluhy/"/>
   </url>
 </urlset>
