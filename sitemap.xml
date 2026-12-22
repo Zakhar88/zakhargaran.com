@@ -3,14 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://zakhargaran.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/"/>
   </url>
   <url>
     <loc>https://zakhargaran.com/en/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/"/>
@@ -31,14 +31,14 @@
   </url>
   <url>
     <loc>https://zakhargaran.com/blog/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/blog/"/>
   </url>
   <url>
     <loc>https://zakhargaran.com/en/blog/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/blog/"/>
@@ -140,6 +140,20 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/pro-mene/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/about/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/pro-mene/"/>
+  </url>
+  <url>
+    <loc>https://zakhargaran.com/blog/mistral-5-flash-ekonomiia-na-shi/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/blog/mistral-5-flash-ekonomiia-na-shi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/blog/mistral-5-flash-save-on-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/blog/mistral-5-flash-ekonomiia-na-shi/"/>
+  </url>
+  <url>
+    <loc>https://zakhargaran.com/en/blog/mistral-5-flash-save-on-ai/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://zakhargaran.com/blog/mistral-5-flash-ekonomiia-na-shi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/blog/mistral-5-flash-save-on-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/blog/mistral-5-flash-ekonomiia-na-shi/"/>
   </url>
   <url>
     <loc>https://zakhargaran.com/blog/feik-pro-sekretnu-movu-shi/</loc>
