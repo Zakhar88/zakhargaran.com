@@ -209,3 +209,12 @@ footer p { margin: 0 0 6px; }
   .service-contact { padding: 20px; }
   .services .btn { justify-content: center; flex: 1 1 100%; text-align: center; }
 }
+
+/* Tables in articles */
+.table-wrap { overflow-x: auto; margin: 1.25rem 0; }
+.article table { width: 100%; border-collapse: collapse; font-size: 0.95em; font-variant-numeric: tabular-nums; }
+.article th, .article td { padding: 0.6rem 0.75rem 0.6rem 0; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.article th:first-child { text-align: left; white-space: normal; }
+.article tbody th { font-weight: 500; }
+.article th:last-child, .article td:last-child { padding-right: 0; }
+@media (max-width: 480px) { .article table { font-size: 0.8em; } .article th, .article td { padding-right: 0.45rem; } }

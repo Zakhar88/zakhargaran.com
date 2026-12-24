@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much Ukrainian costs in AI: comparing tokens on my own texts - Zakhar Garan</title>
+<meta name="description" content="Zakhar Garan on how many more tokens AI spends on Ukrainian than on English, and why the gap almost disappears when you work with code.">
+<link rel="canonical" href="https://zakhargaran.com/en/blog/how-many-tokens-ukrainian-costs/">
+<link rel="alternate" hreflang="uk" href="https://zakhargaran.com/blog/skilky-tokeniv-koshtuie-ukrainska/">
+<link rel="alternate" hreflang="en" href="https://zakhargaran.com/en/blog/how-many-tokens-ukrainian-costs/">
+<link rel="alternate" hreflang="x-default" href="https://zakhargaran.com/blog/skilky-tokeniv-koshtuie-ukrainska/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How much Ukrainian costs in AI: comparing tokens on my own texts - Zakhar Garan">
+<meta property="og:description" content="Zakhar Garan on how many more tokens AI spends on Ukrainian than on English, and why the gap almost disappears when you work with code.">
+<meta property="og:url" content="https://zakhargaran.com/en/blog/how-many-tokens-ukrainian-costs/">
+<meta property="og:image" content="https://zakhargaran.com/zakhar-garan.jpg">
+<meta property="og:image:alt" content="Zakhar Garan (Гаран Захар)">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://zakhargaran.com/en/blog/how-many-tokens-ukrainian-costs/#article",
+      "headline": "How much Ukrainian costs in AI: comparing tokens on my own texts",
+      "description": "Zakhar Garan on how many more tokens AI spends on Ukrainian than on English, and why the gap almost disappears when you work with code.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "url": "https://zakhargaran.com/en/blog/how-many-tokens-ukrainian-costs/",
+      "mainEntityOfPage": "https://zakhargaran.com/en/blog/how-many-tokens-ukrainian-costs/",
+      "image": "https://zakhargaran.com/zakhar-garan.jpg",
+      "author": {
+        "@id": "https://zakhargaran.com/#person"
+      },
+      "publisher": {
+        "@id": "https://zakhargaran.com/#person"
+      },
+      "isPartOf": {
+        "@id": "https://zakhargaran.com/en/blog/#blog"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Zakhar Garan",
+          "item": "https://zakhargaran.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://zakhargaran.com/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How much Ukrainian costs in AI: comparing tokens on my own texts",
+          "item": "https://zakhargaran.com/en/blog/how-many-tokens-ukrainian-costs/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://zakhargaran.com/#person",
+      "name": "Zakhar Garan",
+      "alternateName": [
+        "Захар Гаран",
+        "Гаран Захар",
+        "Zakhar Garan",
+        "Zakhar Haran"
+      ],
+      "url": "https://zakhargaran.com/"
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="topbar">
+    <a class="crumb" href="/en/blog/">← Blog</a>
+    <nav class="lang" aria-label="Language / Мова"><a href="/blog/skilky-tokeniv-koshtuie-ukrainska/" lang="uk">UA</a><a href="/en/blog/how-many-tokens-ukrainian-costs/" aria-current="page" lang="en">EN</a></nav>
+  </div>
+
+  <article class="article">
+    <header class="post-head">
+      <p class="eyebrow">Blog · Zakhar Garan</p>
+      <h1>How much Ukrainian costs in AI: comparing tokens on my own texts</h1>
+      <p class="byline">By: <a href="/en/" rel="author">Zakhar Garan</a> · <time datetime="2026-12-25">25 December 2026</time></p>
+    </header>
+    <p>I once wrote on LinkedIn that chatting with AI in Ukrainian costs 40-60% more than in English, while working with code costs only 5-10% more. Those numbers were not mine, so I asked Claude to check them on my own texts.</p>
+    <p>My site has the same pages in Ukrainian and English. Here is how many tokens seven of those pairs came to:</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">Tokenizer</th><th scope="col">Ukrainian</th><th scope="col">English</th><th scope="col">Difference</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Llama 3</th><td>6,644</td><td>5,014</td><td>+33%</td></tr>
+        <tr><th scope="row">OpenAI o200k</th><td>6,877</td><td>5,032</td><td>+37%</td></tr>
+        <tr><th scope="row">Mistral Tekken</th><td>7,152</td><td>5,185</td><td>+38%</td></tr>
+        <tr><th scope="row">OpenAI cl100k, older</th><td>10,798</td><td>5,145</td><td>+110%</td></tr>
+      </tbody>
+    </table></div>
+    <p>Tokens are the pieces a model cuts text into, and they are what we pay for. Ukrainian words get cut into smaller pieces, but in newer tokenizers the gap is already much smaller.</p>
+    <p>Claude's tokenizer is closed, so I did not measure it. In <a href="https://soboldev.com/Articles/Details/11">someone else's comparison of three texts</a>, Opus 5 and Sonnet 5 counted 54-84% more tokens for Ukrainian.</p>
+    <h2>With code, the gap almost disappears</h2>
+    <p>The example was a short task, the answer to it and a Swift file of 5,168 tokens. The task and answer are 42% longer in Ukrainian, but together with the file the difference is only 1.3%: the code is the same in both languages, and it takes up almost all of the volume. In money that is about 4%, if an output token costs five times as much as an input one.</p>
+    <p>This is a small test, and it leaves out caching and reasoning tokens, so your bill may differ.</p>
+    <p>I write in Ukrainian myself because it is more convenient, and I had already forgotten that you can save on this. With code the saving is tiny, but for long chats and large texts English will be noticeably cheaper.</p>
+    <p>What language do you use with AI?</p>
+  </article>
+
+  <section class="author">
+    <img src="/zakhar-garan.jpg" width="400" height="400" alt="Zakhar Garan (Гаран Захар)">
+    <div>
+      <h2>About the author</h2>
+      <p><a href="/en/about/">Zakhar Garan (Гаран Захар)</a> is a Senior iOS Engineer and iOS Tech Lead from Ivano-Frankivsk, Ukraine, with 11+ years of native iOS development. He created <a href="/en/home-rate/">Home Rate</a>, a housing reviews app.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>More articles</h2>
+    <ul class="posts">
+      <li><a href="/en/blog/mistral-5-flash-save-on-ai/">How to save on AI? Mistral 5 Flash is 10-17 times cheaper than Claude Sonnet 5.5 and GPT-6.2 Sol</a><span>Zakhar Garan compares Mistral 5 Flash, Claude and GPT prices per 1M tokens, and explains when to pick a cheaper model and when a flagship.</span></li>
+      <li><a href="/en/blog/fake-ai-secret-language-story/">The fake “secret AI language” story: what researchers actually found</a><span>Zakhar Garan debunks the viral claim that AI invented its own language: what the Emergence study actually showed and what Microsoft&#x27;s Brad Smith said.</span></li>
+      <li><a href="/en/blog/strengthen-your-cv-and-linkedin/">How to strengthen your CV and LinkedIn: a step-by-step guide for developers</a><span>Zakhar Garan on how developers can check and strengthen their CV and LinkedIn profile: 12 steps and a checklist. The guide was compiled with AI assistance.</span></li>
+      <li><a href="/en/blog/pull-request-bottleneck-ai-coding/">The main bottleneck in the age of AI coding is the pull request</a><span>Zakhar Garan on why pull request review has become the bottleneck of AI-assisted development, and how agents take over the first review pass.</span></li>
+      <li><a href="/en/blog/how-to-save-ai-tokens/">How to save AI tokens</a><span>Zakhar Garan&#x27;s practical tips for spending fewer tokens in Claude, Cursor and Codex without losing quality.</span></li>
+      <li><a href="/en/blog/fable-opus-sonnet-or-haiku/">Fable, Opus, Sonnet or Haiku? How not to overpay for AI without losing quality</a><span>Zakhar Garan on which Claude model to pick for which task, and how to combine models in your workflow.</span></li>
+      <li><a href="/en/blog/ai-video-editing/">AI and video editing: how easy it has become</a><span>Zakhar Garan on editing video with an AI agent: Claude, CapCut, DaVinci Resolve and why MCP matters.</span></li>
+      <li><a href="/en/blog/fake-ai-income-stories/">Fake stories about AI making money on its own</a><span>Zakhar Garan on viral made-up stories about an AI agent “earning money by itself”, and why they often end with a webinar pitch.</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2026 Zakhar Garan (also spelled Zakhar Haran)</p>
+    <p lang="uk">Гаран Захар, iOS-розробник, автор застосунку Home Rate. Івано-Франківськ.</p>
+  </footer>
+</main>
+</body>
+</html>
