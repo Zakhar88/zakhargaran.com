@@ -43,13 +43,17 @@
     try { localStorage.setItem(KEY, value); } catch (e) { /* keep it for this page only */ }
   }
 
-  // Links in social posts carry ?from=linkedin, ?from=x, ?from=fb: report them as the traffic source.
-  function campaign() {
-    var params = new URLSearchParams(location.search);
-    var from = (params.get("from") || "").toLowerCase();
-    if (!/^[a-z0-9._-]{1,30}$/.test(from) || params.has("utm_source")) return {};
-    var names = { fb: "facebook", ig: "instagram" };
-    return { campaign_source: names[from] || from, campaign_medium: "social" };
+  // Links in social posts carry ?from=linkedin, ?from=x, ?from=fb. Report them as UTM tags, the form Analytics understands.
+  function pageLocation() {
+    var url = new URL(location.href);
+    var from = (url.searchParams.get("from") || "").toLowerCase();
+    if (/^[a-z0-9._-]{1,30}$/.test(from) && !url.searchParams.has("utm_source")) {
+      var names = { fb: "facebook", ig: "instagram" };
+      url.searchParams.delete("from");
+      url.searchParams.set("utm_source", names[from] || from);
+      url.searchParams.set("utm_medium", "social");
+    }
+    return url.href;
   }
 
   var loaded = false;
@@ -66,10 +70,11 @@
       ad_personalization: "denied"
     });
     window.gtag("js", new Date());
-    window.gtag("config", ID, Object.assign({
+    window.gtag("config", ID, {
+      page_location: pageLocation(),
       allow_google_signals: false,
       allow_ad_personalization_signals: false
-    }, campaign()));
+    });
     var s = document.createElement("script");
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
