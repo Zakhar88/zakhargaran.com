@@ -69,12 +69,14 @@
       ad_user_data: "denied",
       ad_personalization: "denied"
     });
-    window.gtag("js", new Date());
-    window.gtag("config", ID, {
+    // "set", not "config": this property's tag ignores parameters passed in "config".
+    window.gtag("set", {
       page_location: pageLocation(),
       allow_google_signals: false,
       allow_ad_personalization_signals: false
     });
+    window.gtag("js", new Date());
+    window.gtag("config", ID);
     var s = document.createElement("script");
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID;
